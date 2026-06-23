@@ -1,0 +1,13 @@
+{
+  "name": "rabbitmq-hola-mundo",
+  "version": "1.0.0",
+  "description": "Proyecto de demostración RabbitMQ - Ing. Sistemas de Información",
+  "scripts": {
+    "productor": "node src/productor.js",
+    "consumidor1": "node src/consumidor1.js",
+    "consumidor2": "node src/consumidor2.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
